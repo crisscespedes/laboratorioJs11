@@ -102,9 +102,61 @@ for(let i = 1; i<=20; i++){
 }
 */
 //Ejercicio 8
-
+/*
 for(let i = 1; i<=50; i++){
     if(i % 2 == 0){
         console.log(i);
     }
 }
+*/
+//Ejercicio 9
+/*
+let contador = 20;
+while(contador >= 1 ){
+    console.log(contador);
+    contador--;
+}
+*/
+//Ejercicio 10
+/*
+let contraseña = Number(prompt("Ingrese contraseña: "))
+
+while(contraseña !== 1234){
+    contraseña = Number(prompt("Ingrese contraseña: "));
+}
+console.log("Contraseña correcta !!!");
+*/
+//Ejercicio 11
+/*
+function mostrarInstituto(){
+    console.log("Instituto Incos");
+}
+mostrarInstituto();
+*/
+
+//Ejercicio 12
+/*
+let nombre = prompt("Ingrese nombre: ");
+function mostrarNombre(nombre){
+    return nombre;
+}
+let mostrar = mostrarNombre(nombre);
+console.log(nombre);
+*/
+//Ejercicio 13
+/*
+function sumar(a,b){
+    return a + b;
+}
+console.log(sumar(10,50));
+*/
+
+//Ejercicio 14 
+/*
+function calcularArea(base, altura){
+    return (base*altura)/2;
+}
+console.log(calcularArea(5,5));
+*/
+
+//Ejercicio 15
